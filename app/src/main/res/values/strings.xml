@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Notes</string>
+    <string name="logo_description">Notes logo</string>
+    <string name="count_start">0</string>
+    <string name="title_hint">Title</string>
+    <string name="body_hint">Write something…</string>
+    <string name="error_no_title">Give your note a title first.</string>
+    <string name="counter_start">0 / 140</string>
+    <string name="counter">%1$d / 140</string>
+    <string name="clear">Clear</string>
+    <string name="add">Add</string>
+    <string name="your_notes">YOUR NOTES</string>
+    <string name="list_hint">Tap to open · hold to delete</string>
+    <string name="empty">No notes yet.\nWrite your first one above.</string>
+    <string name="note_added">Note added</string>
+    <string name="note_deleted">Note deleted</string>
+    <string name="note_kicker">NOTE</string>
+    <string name="back_to_notes">Back to notes</string>
+    <string name="share">Share</string>
+    <string name="save">Save</string>
+    <string name="note_saved">Note saved</string>
+    <string name="error_title_taken">A note already has this title.</string>
+    <string name="error_too_long">140 characters at most.</string>
+</resources>
